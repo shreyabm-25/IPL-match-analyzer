@@ -33,7 +33,7 @@ def get_valid_team(prompt: str, valid_teams: list) -> str:
 
 
 def main():
-    filepath = "data/matches.csv"
+   filepath = "matches.csv"
     try:
         analyzer = IPLAnalyzer(filepath)
     except (FileNotFoundError, ValueError) as e:
